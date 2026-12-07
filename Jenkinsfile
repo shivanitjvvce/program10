@@ -1,9 +1,10 @@
+
 pipeline {
     agent any
 
     environment {
         REGISTRY = "localhost:5001"
-        IMAGE_NAME = "shi-app"
+        IMAGE_NAME = "abh-app"
     }
 
     stages {
@@ -15,7 +16,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-                bat 'C:\Users\vvce\AppData\Local\Microsoft\WindowsApps\python.exe'
+                bat 'C:\\Users\\VVCE\\AppData\\Local\\Programs\\Python\\Python312\\python.exe app.py'
             }
         }
 
@@ -39,4 +40,3 @@ pipeline {
         }
     }
 }
-
